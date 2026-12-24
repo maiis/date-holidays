@@ -575,8 +575,6 @@ holidays:
               en: Monday after Federal Day of Thanksgiving, Repentance and Prayer
           12-26: false
       # @source https://www.vs.ch/fr/web/srh/plan-de-travail
-      # @source https://www.vs.ch/documents/34343772/34344815/2026%20-%20Plan%20de%20travail.pdf/06a67657-fe22-105a-b666-819d65956154
-      # @source https://www.vs.ch/documents/34343772/34344815/2027%20-%20Plan%20de%20travail%20SRH.pdf/b954ac0b-7337-4ee0-013f-2e4049c65e11
       VS:
         names:
           fr: Canton du Valais
@@ -617,79 +615,6 @@ holidays:
             _name: 12-24
           12-26:
             type: optional
-          # Administration cantonale - plan de travail 2026
-          "2026-04-03":
-            _name: easter -2
-            type: optional
-            note: Canton of Valais administration - day off
-          "2026-05-15":
-            name:
-              de: DCE vom 03.09.2025
-              fr: DCE du 03.09.2025
-              en: DCE of 03.09.2025
-            type: optional
-            note: Canton of Valais administration - day off
-          "2026-12-28":
-            name:
-              de: Erster Werktag nach Weihnachten
-              fr: 1er jour ouvrable après Noël
-              en: First working day after Christmas
-            type: optional
-            note: Canton of Valais administration - Art. 29
-          "2026-12-31 12:00":
-            name:
-              de: Silvester
-              fr: Veille de Nouvel An
-              en: New Year's Eve
-            type: optional
-            note: Canton of Valais administration - afternoon only, Art. 29
-          # Administration cantonale - plan de travail 2027
-          "2027-03-26":
-            _name: easter -2
-            type: optional
-            note: Canton of Valais administration - day off
-          "2027-05-07":
-            name:
-              de: DCE vom 19.08.2026
-              fr: DCE du 19.08.2026
-              en: DCE of 19.08.2026
-            type: optional
-            note: Canton of Valais administration - day off
-          "2027-05-28":
-            name:
-              de: DCE vom 19.08.2026
-              fr: DCE du 19.08.2026
-              en: DCE of 19.08.2026
-            type: optional
-            note: Canton of Valais administration - day off
-          "2027-12-24 00:00 PT12H":
-            name:
-              de: DCE vom 19.08.2026 (Vormittag)
-              fr: DCE du 19.08.2026 (matin)
-              en: DCE of 19.08.2026 (morning)
-            type: optional
-            note: Canton of Valais administration - morning only
-          "2027-12-27":
-            name:
-              de: Erster Werktag nach Weihnachten
-              fr: 1er jour ouvrable après Noël
-              en: First working day after Christmas
-            type: optional
-            note: Canton of Valais administration - Art. 29
-          "2027-12-31 00:00 PT12H":
-            name:
-              de: DCE vom 19.08.2026 (Vormittag)
-              fr: DCE du 19.08.2026 (matin)
-              en: DCE of 19.08.2026 (morning)
-            type: optional
-            note: Canton of Valais administration - morning only
-          "2027-12-31 12:00":
-            name:
-              de: Silvester
-              fr: Veille de Nouvel An
-              en: New Year's Eve
-            type: optional
-            note: Canton of Valais administration - afternoon only, Art. 29
       NE:
         names:
           fr: Canton de Neuchâtel

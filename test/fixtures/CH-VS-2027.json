@@ -36,16 +36,6 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2027-03-26 00:00:00",
-    "start": "2027-03-25T23:00:00.000Z",
-    "end": "2027-03-26T23:00:00.000Z",
-    "name": "Vendredi saint",
-    "type": "optional",
-    "note": "Canton of Valais administration - day off",
-    "rule": "2027-03-26",
-    "_weekday": "Fri"
-  },
-  {
     "date": "2027-03-28 00:00:00",
     "start": "2027-03-27T23:00:00.000Z",
     "end": "2027-03-28T22:00:00.000Z",
@@ -82,16 +72,6 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2027-05-07 00:00:00",
-    "start": "2027-05-06T22:00:00.000Z",
-    "end": "2027-05-07T22:00:00.000Z",
-    "name": "DCE du 19.08.2026",
-    "type": "optional",
-    "note": "Canton of Valais administration - day off",
-    "rule": "2027-05-07",
-    "_weekday": "Fri"
-  },
-  {
     "date": "2027-05-09 00:00:00",
     "start": "2027-05-08T22:00:00.000Z",
     "end": "2027-05-09T22:00:00.000Z",
@@ -126,16 +106,6 @@
     "type": "public",
     "rule": "easter 60",
     "_weekday": "Thu"
-  },
-  {
-    "date": "2027-05-28 00:00:00",
-    "start": "2027-05-27T22:00:00.000Z",
-    "end": "2027-05-28T22:00:00.000Z",
-    "name": "DCE du 19.08.2026",
-    "type": "optional",
-    "note": "Canton of Valais administration - day off",
-    "rule": "2027-05-28",
-    "_weekday": "Fri"
   },
   {
     "date": "2027-06-06 00:00:00",
@@ -183,16 +153,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2027-12-24 00:00:00",
-    "start": "2027-12-23T23:00:00.000Z",
-    "end": "2027-12-24T11:00:00.000Z",
-    "name": "DCE du 19.08.2026 (matin)",
-    "type": "optional",
-    "note": "Canton of Valais administration - morning only",
-    "rule": "2027-12-24 00:00 PT12H",
-    "_weekday": "Fri"
-  },
-  {
     "date": "2027-12-24 12:00:00",
     "start": "2027-12-24T11:00:00.000Z",
     "end": "2027-12-24T23:00:00.000Z",
@@ -218,35 +178,5 @@
     "type": "optional",
     "rule": "12-26",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2027-12-27 00:00:00",
-    "start": "2027-12-26T23:00:00.000Z",
-    "end": "2027-12-27T23:00:00.000Z",
-    "name": "1er jour ouvrable après Noël",
-    "type": "optional",
-    "note": "Canton of Valais administration - Art. 29",
-    "rule": "2027-12-27",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2027-12-31 00:00:00",
-    "start": "2027-12-30T23:00:00.000Z",
-    "end": "2027-12-31T11:00:00.000Z",
-    "name": "DCE du 19.08.2026 (matin)",
-    "type": "optional",
-    "note": "Canton of Valais administration - morning only",
-    "rule": "2027-12-31 00:00 PT12H",
-    "_weekday": "Fri"
-  },
-  {
-    "date": "2027-12-31 12:00:00",
-    "start": "2027-12-31T11:00:00.000Z",
-    "end": "2027-12-31T23:00:00.000Z",
-    "name": "Veille de Nouvel An",
-    "type": "optional",
-    "note": "Canton of Valais administration - afternoon only, Art. 29",
-    "rule": "2027-12-31 12:00",
-    "_weekday": "Fri"
   }
 ]
